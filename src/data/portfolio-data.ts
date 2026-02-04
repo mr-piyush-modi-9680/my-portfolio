@@ -135,7 +135,7 @@ export const portfolioData = {
       issuer: "geeksforgeeks and UiPath",
       year: "2026",
       category: "AI",
-      image: "Certificate/uipat certificate gfg.png"
+      image: "/Certificate/uipat certificate gfg.png"
     },
     {
       id: "cert-ds-1",
@@ -143,7 +143,7 @@ export const portfolioData = {
       issuer: "geeksforgeeks and National Skillup",
       year: "2026",
       category: "Data Science",
-      image: "Certificate/gfg certificate ds.png"
+      image: "/Certificate/gfg certificate ds.png"
     },
     {
       id: "cert-ds-2",
@@ -151,7 +151,7 @@ export const portfolioData = {
       issuer: "Skill India",
       year: "2025",
       category: "Data Science",
-      image: "Certificate/NSDC DAAT SCIENCE CERTIFICATE.jpg"
+      image: "/Certificate/NSDC DAAT SCIENCE CERTIFICATE.jpg"
     },
     {
       id: "cert-ai-3",
@@ -159,7 +159,7 @@ export const portfolioData = {
       issuer: "Internshala",
       year: "2025",
       category: "Data Science",
-      image: "Certificate/internshala Data Science.png"
+      image: "/Certificate/internshala Data Science.png"
     },
     {
       id: "cert-ai-4",
@@ -167,7 +167,7 @@ export const portfolioData = {
       issuer: "Scaler",
       year: "2025",
       category: "DBMS",
-      image: "Certificate/DBMS Certificate.png"
+      image: "/Certificate/DBMS Certificate.png"
     }
   ]
 };
